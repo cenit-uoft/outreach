@@ -36,15 +36,17 @@ export default {
     }
   },
   "publication": {
-    title: "Publications",
-    type: "page",
-    theme: {
-      sidebar: false,
-      toc: false,
-      breadcrumb: false,
-      timestamp: false,
-      pagination: false,
-      layout: 'default',
+    title: <span className="font-normal text-lg text-gray-800">Publications</span>,
+    type: "menu",
+    items: {
+      articles: {
+        title: "Articles",
+        href: "/publications/articles"
+      },
+      "technical-reports": {
+        title: "Technical Reports",
+        href: "/publications/reports"
+      }
     }
   },
   "patents": {
