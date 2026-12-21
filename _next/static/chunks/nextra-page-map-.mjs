@@ -1,6 +1,7 @@
 import meta from "../../../pages/_meta.tsx";
 import events_meta from "../../../pages/events/_meta.tsx";
 import people_meta from "../../../pages/people/_meta.tsx";
+import publications_meta from "../../../pages/publications/_meta.tsx";
 import research_meta from "../../../pages/research/_meta.tsx";
 import technology_meta from "../../../pages/technology/_meta.tsx";
 export const pageMap = [{
@@ -518,12 +519,25 @@ export const pageMap = [{
     "date": "2026/07/13"
   }
 }, {
-  name: "publication",
-  route: "/publication",
-  frontMatter: {
-    "title": "CENIT Publications",
-    "date": "2026/07/13"
-  }
+  name: "publications",
+  route: "/publications",
+  children: [{
+    data: publications_meta
+  }, {
+    name: "articles",
+    route: "/publications/articles",
+    frontMatter: {
+      "title": "Articles",
+      "date": "2026/12/21"
+    }
+  }, {
+    name: "reports",
+    route: "/publications/reports",
+    frontMatter: {
+      "title": "CENIT Reports",
+      "date": "2026/12/21"
+    }
+  }]
 }, {
   name: "research",
   route: "/research",
